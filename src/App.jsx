@@ -269,15 +269,6 @@ export default function App() {
 
         <div className="relative z-10 flex flex-col items-center text-center w-full max-w-4xl gap-6">
 
-          {/* Avatar */}
-          <div className="hero-item w-24 h-24 sm:w-28 sm:h-28 md:w-36 md:h-36
-            rounded-full bg-darkText border-2 border-accent/30 flex-shrink-0
-            flex items-center justify-center
-            shadow-[0_0_60px_rgba(212,168,67,0.12)]">
-            <span className="font-serif italic text-2xl md:text-3xl text-accent/50">SAG</span>
-            {/* ↑ Remplace par : <img src="votre-photo.jpg" className="w-full h-full rounded-full object-cover" /> */}
-          </div>
-
           {/* Name */}
           <h1 className="hero-item font-black leading-[1.05] tracking-tighter w-full"
             style={{ fontSize: 'clamp(2rem, 7vw + 0.5rem, 5.5rem)' }}>
